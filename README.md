@@ -2,9 +2,9 @@
 
 # SDD Workflow Kit
 
-### Una metodología SDD portable para proyectos y agentes de código
+### A portable SDD workflow for projects and coding agents
 
-Convierte ideas en especificaciones, planes y tareas verificables. Instálala en otros repositorios sin añadir dependencias ni modificar la configuración global de tus agentes.
+Turn ideas into specifications, plans, and verifiable tasks. Add the workflow to other repositories without extra dependencies or global agent configuration.
 
 [![Apache-2.0](https://img.shields.io/badge/license-Apache--2.0-blue.svg)](LICENSE)
 [![Python 3.9+](https://img.shields.io/badge/python-3.9%2B-3776AB.svg)](https://www.python.org/)
@@ -14,94 +14,94 @@ Convierte ideas en especificaciones, planes y tareas verificables. Instálala en
 
 ---
 
-## Flujo SDD
+## SDD workflow
 
 ```mermaid
 flowchart TD
-    A[Petición] --> B[Aclarar alcance]
-    B --> C[Especificar requisitos]
-    C --> D{¿Spec aprobada?}
+    A[Request] --> B[Clarify scope]
+    B --> C[Specify requirements]
+    C --> D{Spec approved?}
     D -- No --> C
-    D -- Sí --> E[Planificar]
-    E --> F{¿Plan aprobado?}
+    D -- Yes --> E[Plan]
+    E --> F{Plan approved?}
     F -- No --> E
-    F -- Sí --> G[Desglosar tareas]
-    G --> H{¿Tarea autorizada?}
-    H -- No --> I[Esperar aprobación]
+    F -- Yes --> G[Break down tasks]
+    G --> H{Task authorized?}
+    H -- No --> I[Wait for approval]
     I --> H
-    H -- Sí --> J[Implementar]
-    J --> K{¿Verificación correcta?}
+    H -- Yes --> J[Implement]
+    J --> K{Verification passes?}
     K -- No --> J
-    K -- Sí --> L[Registrar evidencia y cerrar]
+    K -- Yes --> L[Record evidence and close]
 ```
 
-SDD Workflow Kit aporta el método y los archivos iniciales. Cada equipo decide sus aprobaciones, tracker, comandos de verificación y reglas técnicas.
+SDD Workflow Kit provides the workflow and starter files. Each team defines its own approvals, tracker, verification commands, and technical rules.
 
-## Inicio rápido
+## Quick start
 
-Necesitas Git y Python 3.9 o superior. Clona el repositorio y apunta el inicializador a una carpeta de proyecto que ya exista:
+You need Git and Python 3.9 or later. Clone the repository and point the initializer to an existing project directory:
 
 ```bash
 git clone https://github.com/RiverFlow96/sdd-workflow-kit.git
 cd sdd-workflow-kit
-python3 scripts/init.py /ruta/a/tu-proyecto
+python3 scripts/init.py /path/to/your-project
 ```
 
-En Windows, ejecuta desde PowerShell:
+On Windows, run these commands in PowerShell:
 
 ```powershell
 git clone https://github.com/RiverFlow96/sdd-workflow-kit.git
 cd sdd-workflow-kit
-py scripts/init.py "C:\ruta\a\tu-proyecto"
+py scripts/init.py "C:\path\to\your-project"
 ```
 
-El inicializador es local y autocontenido. No necesita conexión a internet una vez clonado el kit.
+The initializer runs locally and is self-contained. It does not need an internet connection after you clone the kit.
 
-## Después de instalar
+## After installation
 
-1. En el proyecto destino, completa `docs/sdd/project-policy.md` con responsables, gates, tracker y verificaciones.
-2. Lee `docs/sdd/methodology.md` y adáptala a la escala y el riesgo del proyecto.
-3. Crea cada cambio a partir de `docs/sdd/templates/spec.md`, `plan.md` y `tasks.md`.
-4. Revisa las instrucciones de agentes y combina manualmente cualquier archivo que ya existía.
+1. In the target project, complete `docs/sdd/project-policy.md` with its owners, approval gates, tracker, and verification commands.
+2. Read `docs/sdd/methodology.md` and adapt it to the project's size and risk.
+3. Start each change from `docs/sdd/templates/spec.md`, `plan.md`, and `tasks.md`.
+4. Review the agent instructions and manually merge them with any files that already existed.
 
-### Archivos que se crean
+### Files created
 
 ```text
-tu-proyecto/
-├── AGENTS.md                         # solo si no existía
-├── CLAUDE.md                         # solo si no existía
+your-project/
+├── AGENTS.md                         # only if it did not already exist
+├── CLAUDE.md                         # only if it did not already exist
 └── docs/sdd/
     ├── methodology.md
-    ├── project-policy.md             # completar antes de usar
+    ├── project-policy.md             # complete before use
     └── templates/
         ├── spec.md
         ├── plan.md
         └── tasks.md
 ```
 
-Los archivos existentes se preservan: el inicializador nunca los sobrescribe. Si ya tienes `AGENTS.md` o `CLAUDE.md`, integra sus instrucciones con las plantillas manualmente.
+Existing files are preserved; the initializer never overwrites them. If `AGENTS.md` or `CLAUDE.md` already exists, merge its instructions with the starter files manually.
 
-## Qué incluye
+## What's included
 
-| Ruta | Para qué sirve |
+| Path | Purpose |
 |---|---|
-| [`docs/methodology.md`](docs/methodology.md) | Flujo SDD, reglas de trabajo y definición de terminado |
-| [`docs/templates/`](docs/templates/) | Plantillas canónicas para spec, plan y tareas |
-| [`templates/project/`](templates/project/) | Política local e instrucciones iniciales para agentes |
-| [`adapters/`](adapters/README.md) | Cómo conectar otros agentes sin duplicar reglas |
-| [`docs/adoption-guide.md`](docs/adoption-guide.md) | Instalación, actualización y adaptación a otros equipos |
-| [`scripts/init.py`](scripts/init.py) | Inicializador seguro que conserva archivos preexistentes |
+| [`docs/methodology.md`](docs/methodology.md) | SDD workflow, working rules, and definition of done |
+| [`docs/templates/`](docs/templates/) | Canonical specification, plan, and task templates |
+| [`templates/project/`](templates/project/) | Local policy and starter agent instructions |
+| [`adapters/`](adapters/README.md) | Connect other agents without duplicating rules |
+| [`docs/adoption-guide.md`](docs/adoption-guide.md) | Installation, updates, and team adoption |
+| [`scripts/init.py`](scripts/init.py) | Safe initializer that preserves existing files |
 
-## Diseñado para adaptarse
+## Built to adapt
 
-- **Sin dependencia de tracker:** GitHub Issues, Jira, GitLab o ningún tracker; se configura por proyecto.
-- **Sin configuración global:** no instala agentes, skills, paquetes ni servicios.
-- **Instrucciones compartidas:** `AGENTS.md` y `CLAUDE.md` remiten al método y a la política local.
-- **Portable:** Markdown y Python estándar; la copia instalada funciona sin depender de este repositorio.
-- **Control humano:** el kit documenta gates; no crea tareas remotas, ramas, commits ni despliegues automáticamente.
+- **No tracker lock-in:** configure GitHub Issues, Jira, GitLab, or no tracker per project.
+- **No global setup:** does not install agents, skills, packages, or services.
+- **Shared instructions:** `AGENTS.md` and `CLAUDE.md` point to the local workflow and policy.
+- **Portable:** Markdown and the Python standard library; the installed copy works independently of this repository.
+- **Human-controlled:** documents approval gates but does not create remote tasks, branches, commits, or deployments automatically.
 
-> Las reglas de dominio, tecnología, seguridad y gobierno de cada proyecto deben configurarse localmente; no son predeterminados de este kit.
+> Configure each project's domain, technology, security, and governance rules locally. They are not defaults of this kit.
 
-## Licencia
+## License
 
-SDD Workflow Kit se ofrece bajo **Apache License 2.0**. Puedes consultar sus condiciones en [`LICENSE`](LICENSE) y el [texto oficial](https://www.apache.org/licenses/LICENSE-2.0).
+SDD Workflow Kit is available under the **Apache License 2.0**. See [`LICENSE`](LICENSE) and the [official license text](https://www.apache.org/licenses/LICENSE-2.0).
