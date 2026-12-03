@@ -47,12 +47,19 @@ cd sdd-workflow-kit
 python3 scripts/init.py /path/to/your-project
 ```
 
+Check an existing installation without changing it:
+
+```bash
+python3 scripts/init.py --check /path/to/your-project
+```
+
 On Windows, run these commands in PowerShell:
 
 ```powershell
 git clone https://github.com/RiverFlow96/sdd-workflow-kit.git
 cd sdd-workflow-kit
 py scripts/init.py "C:\path\to\your-project"
+py scripts/init.py --check "C:\path\to\your-project"
 ```
 
 The initializer runs locally and is self-contained. It does not need an internet connection after you clone the kit.
@@ -72,7 +79,9 @@ your-project/
 ├── CLAUDE.md                         # only if it did not already exist
 └── docs/sdd/
     ├── methodology.md
-    ├── project-policy.md             # complete before use
+    ├── LICENSE-APACHE-2.0           # license for the installed kit files
+    ├── .sdd-workflow-kit-version    # version initially installed
+    ├── project-policy.md            # complete before use
     └── templates/
         ├── spec.md
         ├── plan.md
@@ -80,6 +89,8 @@ your-project/
 ```
 
 Existing files are preserved; the initializer never overwrites them. If `AGENTS.md` or `CLAUDE.md` already exists, merge its instructions with the starter files manually.
+
+The `--check` diagnostic reports missing or differing files and the installed version. It is read-only; review reported differences manually before updating. The version marker records the version first installed and is not changed by later initialization runs.
 
 ## What's included
 
@@ -91,6 +102,7 @@ Existing files are preserved; the initializer never overwrites them. If `AGENTS.
 | [`adapters/`](adapters/README.md) | Connect other agents without duplicating rules |
 | [`docs/adoption-guide.md`](docs/adoption-guide.md) | Installation, updates, and team adoption |
 | [`scripts/init.py`](scripts/init.py) | Safe initializer that preserves existing files |
+| [`tests/test_init.py`](tests/test_init.py) | Automated tests for installation and diagnostics |
 
 ## Built to adapt
 
@@ -104,4 +116,4 @@ Existing files are preserved; the initializer never overwrites them. If `AGENTS.
 
 ## License
 
-SDD Workflow Kit is available under the **Apache License 2.0**. See [`LICENSE`](LICENSE) and the [official license text](https://www.apache.org/licenses/LICENSE-2.0).
+SDD Workflow Kit is available under the **Apache License 2.0**. See [`LICENSE`](LICENSE) and the [official license text](https://www.apache.org/licenses/LICENSE-2.0). The initializer copies the license into `docs/sdd/LICENSE-APACHE-2.0` so it accompanies the installed kit files without replacing the target project's own license.

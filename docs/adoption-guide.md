@@ -1,15 +1,15 @@
-# Adopción en otros proyectos y equipos
+# Adopt the kit in other projects and teams
 
-## Instalar desde GitHub
+## Install from GitHub
 
-El repositorio es público. Con Git instalado, clona el kit y ejecuta el inicializador sobre una carpeta de proyecto que ya exista.
+The repository is public. With Git installed, clone the kit and run the initializer against an existing project directory.
 
 Linux/macOS:
 
 ```bash
 git clone https://github.com/RiverFlow96/sdd-workflow-kit.git
 cd sdd-workflow-kit
-python3 scripts/init.py /ruta/al/repositorio
+python3 scripts/init.py /path/to/repository
 ```
 
 Windows PowerShell:
@@ -17,23 +17,33 @@ Windows PowerShell:
 ```powershell
 git clone https://github.com/RiverFlow96/sdd-workflow-kit.git
 cd sdd-workflow-kit
-py scripts/init.py "C:\ruta\al\repositorio"
+py scripts/init.py "C:\path\to\repository"
 ```
 
-También puedes descargar el ZIP del repositorio. Una vez copiado el kit a la máquina, el inicializador no necesita conexión de red.
+You can also download the repository ZIP. After the kit is on the machine, the initializer does not need a network connection.
 
-## Configurar el proyecto destino
+## Configure the target project
 
-1. Revisa los archivos creados y completa `docs/sdd/project-policy.md` con las reglas aprobadas del proyecto.
-2. Lee `docs/sdd/methodology.md` y adapta los gates al tamaño y riesgo del trabajo.
-3. Usa las plantillas de `docs/sdd/templates/` para cada cambio.
-4. Si `AGENTS.md` o `CLAUDE.md` ya existían, el inicializador los conserva. Integra las instrucciones manualmente y revisa conflictos antes de usar agentes.
-5. Versiona los archivos del proyecto destino según su flujo normal. SDD Workflow Kit no crea commits ni Issues.
+1. Review the created files and complete `docs/sdd/project-policy.md` with the project's approved rules.
+2. Read `docs/sdd/methodology.md` and adapt its gates to the work's size and risk.
+3. Use the templates in `docs/sdd/templates/` for each change.
+4. If `AGENTS.md` or `CLAUDE.md` already existed, the initializer preserves them. Merge instructions manually and resolve conflicts before using agents.
+5. Commit the target project's files through its normal workflow. SDD Workflow Kit does not create commits or issues.
 
-## Actualizar una instalación
+## Inspect an installation
 
-La inicialización no sobrescribe archivos. Para actualizar una instalación, compara los archivos del proyecto con la nueva versión del kit, aplica los cambios de forma revisable y conserva las decisiones locales. No copies a ciegas sobre documentos modificados.
+Run the diagnostic from a cloned kit directory:
 
-## Variaciones por agente
+```bash
+python3 scripts/init.py --check /path/to/repository
+```
 
-Usa los archivos que el host descubre de forma nativa solo después de consultar su documentación vigente. Si un host necesita instrucciones separadas, haz que apunten a la metodología y política locales. Evita enlaces simbólicos como mecanismo obligatorio: no todos los sistemas, empaquetadores o clones los preservan de la misma forma.
+It reports the installed kit version and missing or differing files. It never writes to the target project. A difference may be a local edit or a file from another kit version, so review it before updating.
+
+## Update an installation
+
+Initialization does not overwrite files. To update an installation, compare the target files with the new kit version, apply changes through review, and preserve local decisions. Do not copy over modified documents blindly. The `.sdd-workflow-kit-version` marker records the version initially installed; the initializer does not change it on subsequent runs.
+
+## Agent-specific variations
+
+Use files that a host discovers natively only after checking its current documentation. If a host needs separate instructions, have them point to the local methodology and policy. Do not require symbolic links: some systems, packaging tools, and clones do not preserve them consistently.

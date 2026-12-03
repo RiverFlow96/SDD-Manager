@@ -1,14 +1,14 @@
-# Tareas: [nombre]
+# Tasks: [name]
 
-- **Spec:** [enlace]
-- **Plan:** [enlace]
-- **Tracker:** [URL o “no aplica”]
+- **Spec:** [link]
+- **Plan:** [link]
+- **Tracker:** [URL or “not applicable”]
 
-## T-001 — [entregable verificable]
-- **Requisitos:** [REQ/AC]
-- **Depende de:** [IDs o ninguna]
-- **Archivos/componentes:** [propiedad prevista]
-- **Aceptación:** [condición observable]
-- **Verificación:** [comando/revisión y evidencia que se registrará]
-- **Estado:** Proposed | Ready | In Progress | In Review | Done
-- **Evidencia/pendientes:** [completar al ejecutar]
+## T-001 — [verifiable deliverable]
+- **Requirements:** [REQ/AC]
+- **Depends on:** [IDs or none]
+- **Files/components:** [planned ownership]
+- **Acceptance:** [observable condition]
+- **Verification:** [command/review and evidence to record]
+- **Status:** Proposed | Ready | In Progress | In Review | Done
+- **Evidence/outstanding work:** [complete during execution]

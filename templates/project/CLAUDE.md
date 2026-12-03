@@ -1,10 +1,10 @@
-# Instrucciones para Claude Code
+# Instructions for Claude Code
 
-Lee `docs/sdd/methodology.md`, `docs/sdd/project-policy.md` y las instrucciones técnicas del proyecto antes de planificar o editar.
+Read `docs/sdd/methodology.md`, `docs/sdd/project-policy.md`, and the project's technical instructions before planning or editing.
 
-- Sigue la fuente de verdad y los gates locales; este archivo no autoriza por sí solo una tarea.
-- Antes de implementar, confirma que spec, plan, tareas, autorización, dependencias y propiedad de archivos están vigentes.
-- Mantén los cambios dentro del alcance aprobado. Si cambian requisitos, detente y solicita la decisión indicada por el proyecto.
-- Registra verificaciones y evidencia en la tarea correspondiente. No declares terminado algo que no se comprobó.
-- No expongas secretos ni realices acciones externas o irreversibles sin autorización.
-- Coordina el trabajo paralelo solo cuando las tareas sean independientes y la propiedad de archivos no se solape.
+- Follow the local source of truth and approval gates; this file does not authorize a task by itself.
+- Before implementation, confirm that the spec, plan, tasks, authorization, dependencies, and file ownership are current.
+- Keep changes within the approved scope. If requirements change, stop and request the decision required by the project.
+- Record checks and evidence in the corresponding task. Do not claim work is complete if it was not verified.
+- Do not expose secrets or take external or irreversible actions without authorization.
+- Coordinate parallel work only when tasks are independent and file ownership does not overlap.

@@ -1,32 +1,32 @@
-# Plan: [nombre]
+# Plan: [name]
 
-- **Spec:** [enlace]
-- **Estado:** Draft | In Review | Approved
+- **Spec:** [link]
+- **Status:** Draft | In Review | Approved
 
-## Enfoque
-[Resumen de la solución propuesta y su relación con los requisitos.]
+## Approach
+[Summary of the proposed solution and how it maps to the requirements.]
 
-## Alternativas consideradas
-| Opción | Ventaja | Coste/riesgo | Decisión |
+## Alternatives considered
+| Option | Benefit | Cost/risk | Decision |
 |---|---|---|---|
-| [opción] | [beneficio] | [impacto] | [motivo] |
+| [option] | [benefit] | [impact] | [reason] |
 
-## Componentes y secuencia
-| Orden | Componente | Entregable | Dependencias |
+## Components and sequence
+| Order | Component | Deliverable | Dependencies |
 |---|---|---|---|
-| 1 | [área] | [resultado] | — |
+| 1 | [area] | [outcome] | — |
 
-## Riesgos y mitigaciones
-| Riesgo | Impacto | Mitigación |
+## Risks and mitigations
+| Risk | Impact | Mitigation |
 |---|---|---|
-| [riesgo] | [impacto] | [acción] |
+| [risk] | [impact] | [action] |
 
-## Verificaciones
-- [Comando o revisión, desde qué directorio y resultado esperado]
+## Verification
+- [Command or review, working directory, and expected result]
 
-## Cambios de datos, infraestructura o interfaces
-[Plan y recuperación si aplica; de lo contrario, indicar no aplica.]
+## Data, infrastructure, or interface changes
+[Plan and recovery steps if applicable; otherwise state not applicable.]
 
-## Aprobación
-- **Aprobado por:** [nombre]
-- **Fecha y revisión aprobada:** [fecha, commit o versión]
+## Approval
+- **Approved by:** [name]
+- **Date and approved revision:** [date, commit, or version]

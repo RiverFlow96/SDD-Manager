@@ -1,13 +1,13 @@
-# Política SDD local
+# Local SDD policy
 
-Completa esta configuración antes de usar el flujo. Estos valores pertenecen a este proyecto; SDD Workflow Kit no los inventa ni los sincroniza automáticamente.
+Complete this configuration before using the workflow. These values belong to this project; SDD Workflow Kit does not invent or synchronize them automatically.
 
-- **Nivel de proceso:** [ligero | estándar | estricto]
-- **Aprobaciones requeridas:** [quién aprueba spec, plan, tareas y cambios de alcance]
-- **Tracker y fuente de verdad:** [herramienta/URL o ninguno]
-- **Estados o señal que autorizan ejecución:** [estados o mecanismo explícito]
-- **Verificaciones requeridas:** [comandos y criterios]
-- **Acciones que requieren autorización adicional:** [merge, publicación, despliegue, gasto, etc.]
-- **Acciones prohibidas:** [..]
+- **Process level:** [lightweight | standard | strict]
+- **Required approvals:** [who approves specs, plans, tasks, and scope changes]
+- **Tracker and source of truth:** [tool/URL or none]
+- **Statuses or signal that authorize execution:** [statuses or explicit mechanism]
+- **Required verification:** [commands and criteria]
+- **Actions requiring additional authorization:** [merge, release, deployment, spending, etc.]
+- **Prohibited actions:** [..]
 
-El flujo general y sus principios están en `methodology.md`. Si esta política contradice otra política vigente del repositorio, resuelve el conflicto con la persona responsable antes de ejecutar trabajo.
+The general workflow and principles are in `methodology.md`. If this policy conflicts with another active repository policy, resolve the conflict with the responsible person before doing the work.

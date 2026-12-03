@@ -1,19 +1,19 @@
-# Adaptadores de agente
+# Agent adapters
 
-Las instrucciones compartidas viven en `templates/project/AGENTS.md`; el flujo vive en `docs/methodology.md`. Los adaptadores deben apuntar a esas fuentes o incorporar una copia sincronizada, sin inventar gates ni permisos distintos.
+Shared instructions live in `templates/project/AGENTS.md`; the workflow lives in `docs/methodology.md`. Adapters should point to those sources or include a synchronized copy without inventing different gates or permissions.
 
-## Codex y agentes compatibles con AGENTS.md
+## Codex and agents that support AGENTS.md
 
-Instalar el archivo `AGENTS.md` en la raíz del repositorio destino. Ajustarlo solo para añadir instrucciones locales y conservar la referencia a `docs/sdd/methodology.md`.
+Install `AGENTS.md` in the target repository root. Edit it only to add local instructions, and keep its reference to `docs/sdd/methodology.md`.
 
 ## Claude Code
 
-El kit instala `CLAUDE.md` como punto de entrada equivalente. Si el repositorio ya tiene uno, combinar manualmente las instrucciones en vez de sobrescribirlo. No instalar ni modificar configuración global.
+The kit installs `CLAUDE.md` as an equivalent entry point. If the repository already has one, combine the instructions manually instead of overwriting it. Do not install or modify global configuration.
 
-## Otros agentes
+## Other agents
 
-Crear un archivo de entrada propio del host solo tras verificar su formato y precedencia en la documentación oficial vigente. Debe enlazar la metodología y las instrucciones del proyecto. El kit no asume que todos los hosts descubren el mismo nombre de archivo ni interpretan enlaces de la misma manera.
+Create a host-specific entry file only after checking its format and precedence in current official documentation. It should link to the methodology and project instructions. The kit does not assume that every host discovers the same filename or interprets links in the same way.
 
-## Prevención de divergencia
+## Preventing drift
 
-Cuando se copien instrucciones en más de un archivo, mantener el mismo contenido normativo y verificar explícitamente las diferencias. Un enlace simbólico puede ser cómodo en una máquina y poco portable en otros sistemas, por lo que no es el mecanismo predeterminado.
+When instructions are copied into multiple files, keep normative content aligned and check for differences explicitly. A symbolic link may be convenient on one machine but is not the default because it is less portable across systems.

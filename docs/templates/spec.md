@@ -1,34 +1,34 @@
-# Spec: [nombre]
+# Spec: [name]
 
-- **Estado:** Draft | In Review | Approved | Superseded
-- **Responsable:** [persona o equipo]
-- **Última actualización:** [YYYY-MM-DD]
+- **Status:** Draft | In Review | Approved | Superseded
+- **Owner:** [person or team]
+- **Last updated:** [YYYY-MM-DD]
 
-## Objetivo
-[Qué resultado se necesita y para quién.]
+## Goal
+[What outcome is needed and for whom?]
 
-## Contexto y problema
-[Situación actual, evidencia y motivo del cambio.]
+## Context and problem
+[Current situation, evidence, and reason for the change.]
 
-## Alcance
-### Incluye
-- [Capacidad o resultado]
+## Scope
+### Included
+- [Capability or outcome]
 
-### No incluye
-- [Límite explícito]
+### Excluded
+- [Explicit boundary]
 
-## Requisitos y criterios de aceptación
-- **REQ-001 / AC-001:** [condición verificable y cómo se comprobará]
+## Requirements and acceptance criteria
+- **REQ-001 / AC-001:** [verifiable condition and how it will be checked]
 
-## Restricciones y supuestos
-- [Restricción confirmada o supuesto etiquetado como tal]
+## Constraints and assumptions
+- [Confirmed constraint or clearly labeled assumption]
 
-## Seguridad, privacidad y operación
-[Impactos aplicables; indicar brevemente si no aplican.]
+## Security, privacy, and operations
+[Applicable impacts; briefly state if none apply.]
 
-## Preguntas abiertas
-- [Pregunta, responsable de resolverla y si bloquea]
+## Open questions
+- [Question, owner, and whether it blocks work]
 
-## Aprobación
-- **Aprobado por:** [nombre]
-- **Fecha y revisión aprobada:** [fecha, commit o versión]
+## Approval
+- **Approved by:** [name]
+- **Date and approved revision:** [date, commit, or version]
