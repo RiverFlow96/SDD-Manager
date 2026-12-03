@@ -6,8 +6,26 @@ Convertir una petición en trabajo revisable, acotado y verificable. La profundi
 
 ## Flujo
 
-```text
-Petición → Spec → Plan → Tareas → autorización de ejecución → Implementación → Verificación → Cierre
+```mermaid
+flowchart TD
+    A[Petición] --> B[Aclarar objetivo, usuarios y límites]
+    B --> C[Especificar requisitos y criterios]
+    C --> D{¿Spec aprobada?}
+    D -- No: revisar --> C
+    D -- Sí --> E[Planificar solución y verificaciones]
+    E --> F{¿Plan aprobado?}
+    F -- No: revisar --> E
+    F -- Sí --> G[Desglosar tareas y dependencias]
+    G --> H{¿Ejecución autorizada?}
+    H -- No --> I[Esperar gate configurado]
+    I --> H
+    H -- Sí --> J[Implementar dentro del alcance]
+    J --> K{¿Cambió el alcance?}
+    K -- Sí --> C
+    K -- No --> L[Ejecutar verificaciones]
+    L --> M{¿Pasan los criterios?}
+    M -- No --> J
+    M -- Sí --> N[Registrar evidencia, actualizar docs y cerrar]
 ```
 
 1. **Aclarar:** identificar objetivo, usuarios, restricciones, supuestos y preguntas abiertas. Separar hechos de hipótesis.

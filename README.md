@@ -16,8 +16,23 @@ Convierte ideas en especificaciones, planes y tareas verificables. Instálala en
 
 ## En una línea
 
-```text
-Idea → Spec → Plan → Tareas → Autorización → Implementación → Verificación
+```mermaid
+flowchart LR
+    A[Petición] --> B[Aclarar objetivo y límites]
+    B --> C[Escribir spec]
+    C --> D{¿Spec aprobada?}
+    D -- No --> C
+    D -- Sí --> E[Preparar plan]
+    E --> F{¿Plan aprobado?}
+    F -- No --> E
+    F -- Sí --> G[Desglosar tareas]
+    G --> H{¿Tarea autorizada?}
+    H -- No --> I[Esperar aprobación o estado listo]
+    I --> H
+    H -- Sí --> J[Implementar]
+    J --> K{¿Verificaciones pasan?}
+    K -- No --> J
+    K -- Sí --> L[Registrar evidencia y cerrar]
 ```
 
 SDD-Manager aporta el método y los archivos iniciales. Cada equipo decide sus aprobaciones, tracker, comandos de verificación y reglas técnicas.
