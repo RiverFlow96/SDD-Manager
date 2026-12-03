@@ -14,23 +14,23 @@ Convierte ideas en especificaciones, planes y tareas verificables. Instálala en
 
 ---
 
-## En una línea
+## Flujo SDD
 
 ```mermaid
-flowchart LR
-    A[Petición] --> B[Aclarar objetivo y límites]
-    B --> C[Escribir spec]
+flowchart TD
+    A[Petición] --> B[Aclarar alcance]
+    B --> C[Especificar requisitos]
     C --> D{¿Spec aprobada?}
     D -- No --> C
-    D -- Sí --> E[Preparar plan]
+    D -- Sí --> E[Planificar]
     E --> F{¿Plan aprobado?}
     F -- No --> E
     F -- Sí --> G[Desglosar tareas]
     G --> H{¿Tarea autorizada?}
-    H -- No --> I[Esperar aprobación o estado listo]
+    H -- No --> I[Esperar aprobación]
     I --> H
     H -- Sí --> J[Implementar]
-    J --> K{¿Verificaciones pasan?}
+    J --> K{¿Verificación correcta?}
     K -- No --> J
     K -- Sí --> L[Registrar evidencia y cerrar]
 ```
