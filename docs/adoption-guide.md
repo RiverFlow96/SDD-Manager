@@ -7,16 +7,16 @@ El repositorio es público. Con Git instalado, clona el kit y ejecuta el inicial
 Linux/macOS:
 
 ```bash
-git clone https://github.com/RiverFlow96/SDD-Manager.git
-cd SDD-Manager
+git clone https://github.com/RiverFlow96/sdd-workflow-kit.git
+cd sdd-workflow-kit
 python3 scripts/init.py /ruta/al/repositorio
 ```
 
 Windows PowerShell:
 
 ```powershell
-git clone https://github.com/RiverFlow96/SDD-Manager.git
-cd SDD-Manager
+git clone https://github.com/RiverFlow96/sdd-workflow-kit.git
+cd sdd-workflow-kit
 py scripts/init.py "C:\ruta\al\repositorio"
 ```
 
@@ -28,7 +28,7 @@ También puedes descargar el ZIP del repositorio. Una vez copiado el kit a la m�
 2. Lee `docs/sdd/methodology.md` y adapta los gates al tamaño y riesgo del trabajo.
 3. Usa las plantillas de `docs/sdd/templates/` para cada cambio.
 4. Si `AGENTS.md` o `CLAUDE.md` ya existían, el inicializador los conserva. Integra las instrucciones manualmente y revisa conflictos antes de usar agentes.
-5. Versiona los archivos del proyecto destino según su flujo normal. SDD-Manager no crea commits ni Issues.
+5. Versiona los archivos del proyecto destino según su flujo normal. SDD Workflow Kit no crea commits ni Issues.
 
 ## Actualizar una instalación
 

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Install the SDD-Manager project starter without overwriting files."""
+"""Install the SDD Workflow Kit project starter without overwriting files."""
 from __future__ import annotations
 
 import argparse

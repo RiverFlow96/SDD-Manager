@@ -1,6 +1,6 @@
 # Política SDD local
 
-Completa esta configuración antes de usar el flujo. Estos valores pertenecen a este proyecto; SDD-Manager no los inventa ni los sincroniza automáticamente.
+Completa esta configuración antes de usar el flujo. Estos valores pertenecen a este proyecto; SDD Workflow Kit no los inventa ni los sincroniza automáticamente.
 
 - **Nivel de proceso:** [ligero | estándar | estricto]
 - **Aprobaciones requeridas:** [quién aprueba spec, plan, tareas y cambios de alcance]

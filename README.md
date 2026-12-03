@@ -1,6 +1,6 @@
 <div align="center">
 
-# SDD-Manager
+# SDD Workflow Kit
 
 ### Una metodología SDD portable para proyectos y agentes de código
 
@@ -35,23 +35,23 @@ flowchart TD
     K -- Sí --> L[Registrar evidencia y cerrar]
 ```
 
-SDD-Manager aporta el método y los archivos iniciales. Cada equipo decide sus aprobaciones, tracker, comandos de verificación y reglas técnicas.
+SDD Workflow Kit aporta el método y los archivos iniciales. Cada equipo decide sus aprobaciones, tracker, comandos de verificación y reglas técnicas.
 
 ## Inicio rápido
 
 Necesitas Git y Python 3.9 o superior. Clona el repositorio y apunta el inicializador a una carpeta de proyecto que ya exista:
 
 ```bash
-git clone https://github.com/RiverFlow96/SDD-Manager.git
-cd SDD-Manager
+git clone https://github.com/RiverFlow96/sdd-workflow-kit.git
+cd sdd-workflow-kit
 python3 scripts/init.py /ruta/a/tu-proyecto
 ```
 
 En Windows, ejecuta desde PowerShell:
 
 ```powershell
-git clone https://github.com/RiverFlow96/SDD-Manager.git
-cd SDD-Manager
+git clone https://github.com/RiverFlow96/sdd-workflow-kit.git
+cd sdd-workflow-kit
 py scripts/init.py "C:\ruta\a\tu-proyecto"
 ```
 
@@ -104,4 +104,4 @@ Los archivos existentes se preservan: el inicializador nunca los sobrescribe. Si
 
 ## Licencia
 
-SDD-Manager se ofrece bajo **Apache License 2.0**. Puedes consultar sus condiciones en [`LICENSE`](LICENSE) y el [texto oficial](https://www.apache.org/licenses/LICENSE-2.0).
+SDD Workflow Kit se ofrece bajo **Apache License 2.0**. Puedes consultar sus condiciones en [`LICENSE`](LICENSE) y el [texto oficial](https://www.apache.org/licenses/LICENSE-2.0).
