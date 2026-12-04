@@ -73,7 +73,8 @@ your-project/
 └── docs/sdd/
     ├── methodology.md
     ├── LICENSE-APACHE-2.0           # license for the installed kit files
-    ├── .sdd-workflow-kit-version    # version initially installed
+    ├── .sdd-workflow-kit-version    # installed version
+    ├── .sdd-workflow-kit.json       # baseline hashes
     ├── project-policy.md            # complete before use
     └── templates/
         ├── spec.md
@@ -86,6 +87,8 @@ Existing files are preserved; the initializer never overwrites them. If `AGENTS.
 The read-only diagnostic distinguishes local policy and agent instructions from managed files. A successful explicit update advances the version marker; initialization alone does not.
 
 ## CLI
+
+Install from a local checkout with `pipx install .` or run `uvx --from . sdd --help` with uv installed. Registry publication is not required for local installation. See [worked examples](examples/README.md).
 
 From the kit checkout, run `python -m sddkit --help`. Commands: `init`, `check`, `new`, `validate`, `status`, `update`. Example: `python -m sddkit new feature-name --target /path/to/project`. Use `update --dry-run` before updating. Validation checks structure, not human authorization.
 
