@@ -17,3 +17,7 @@ Create a host-specific entry file only after checking its format and precedence 
 ## Preventing drift
 
 When instructions are copied into multiple files, keep normative content aligned and check for differences explicitly. A symbolic link may be convenient on one machine but is not the default because it is less portable across systems.
+
+## Optional hosts
+
+For OpenCode, Copilot, Cursor or Gemini CLI, verify native instruction discovery and precedence against current host documentation. Prefer AGENTS.md where supported; otherwise use a project-local entry point referencing the shared methodology and policy. Never overwrite existing instructions.

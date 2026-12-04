@@ -18,22 +18,15 @@ Turn ideas into specifications, plans, and verifiable tasks. Add the workflow to
 
 ```mermaid
 flowchart TD
-    A[Request] --> B[Clarify scope]
-    B --> C[Specify requirements]
-    C --> D{Spec approved?}
-    D -- No --> C
-    D -- Yes --> E[Plan]
-    E --> F{Plan approved?}
-    F -- No --> E
-    F -- Yes --> G[Break down tasks]
-    G --> H{Task authorized?}
-    H -- No --> I[Wait for approval]
-    I --> H
-    H -- Yes --> J[Implement]
-    J --> K{Verification passes?}
-    K -- No --> J
-    K -- Yes --> L[Record evidence and close]
+    A[Request] --> B[Specification]
+    B --> C[Planning]
+    C --> D[Tasks]
+    D --> E[Authorized execution]
+    E --> F[Verification]
+    F --> G[Completion]
 ```
+
+See the [canonical workflow](docs/methodology.md) for gates and scope changes.
 
 SDD Workflow Kit provides the workflow and starter files. Each team defines its own approvals, tracker, verification commands, and technical rules.
 
@@ -80,7 +73,8 @@ your-project/
 └── docs/sdd/
     ├── methodology.md
     ├── LICENSE-APACHE-2.0           # license for the installed kit files
-    ├── .sdd-workflow-kit-version    # version initially installed
+    ├── .sdd-workflow-kit-version    # installed version
+    ├── .sdd-workflow-kit.json       # baseline hashes
     ├── project-policy.md            # complete before use
     └── templates/
         ├── spec.md
@@ -90,7 +84,13 @@ your-project/
 
 Existing files are preserved; the initializer never overwrites them. If `AGENTS.md` or `CLAUDE.md` already exists, merge its instructions with the starter files manually.
 
-The `--check` diagnostic reports missing or differing files and the installed version. It is read-only; review reported differences manually before updating. The version marker records the version first installed and is not changed by later initialization runs.
+The read-only diagnostic distinguishes local policy and agent instructions from managed files. A successful explicit update advances the version marker; initialization alone does not.
+
+## CLI
+
+Install from a local checkout with `pipx install .` or run `uvx --from . sdd --help` with uv installed. Registry publication is not required for local installation. See [worked examples](examples/README.md).
+
+From the kit checkout, run `python -m sddkit --help`. Commands: `init`, `check`, `new`, `validate`, `status`, `update`. Example: `python -m sddkit new feature-name --target /path/to/project`. Use `update --dry-run` before updating. Validation checks structure, not human authorization.
 
 ## What's included
 

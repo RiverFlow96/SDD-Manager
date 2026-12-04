@@ -62,3 +62,11 @@ Examples in this kit do not replace existing policies or grant permissions. Reso
 ## Definition of done
 
 A task is done when it meets its acceptance criteria, passes required checks, records evidence and outstanding work, and updates affected documentation. Do not mark a checkbox complete without evidence.
+
+## Process levels and gates
+
+The local policy is the project constitution. Suggested defaults: lightweight uses a mini-spec with scope, acceptance and verification; standard uses spec, plan and tasks; strict adds risks, recovery, independent review and revision-bound approvals. A fast path must be explicitly allowed by local policy. Record waived gates; unclear authorization is not permission.
+
+## Revisions and task states
+
+Material changes invalidate affected approvals. Return affected documents to Draft or In Review and obtain renewed authorization when required. Suggested states: Proposed → Ready → In Progress → In Review → Done; reopen when verification fails. Ready does not grant authorization unless policy explicitly says so. Resolve overlapping ownership before continuing parallel work and verify integrated results.

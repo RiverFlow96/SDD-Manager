@@ -106,7 +106,7 @@ class InitializerTests(unittest.TestCase):
 
             self.assertEqual(result.returncode, 1)
             self.assertIn("Version: 0.1.0 installed; " + VERSION + " available", result.stdout)
-            self.assertIn("DIFFERS: AGENTS.md", result.stdout)
+            self.assertIn("LOCAL: AGENTS.md", result.stdout)
             self.assertIn("MISSING: docs/sdd/templates/plan.md", result.stdout)
             self.assertIn("Review the reported files manually", result.stdout)
 

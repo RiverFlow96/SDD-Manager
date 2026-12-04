@@ -1,0 +1,29 @@
+name: package
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  smoke:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.14"
+      - run: python -m pip wheel --no-deps . -w dist
+      - run: python -m venv /tmp/sdd-package-test
+      - run: /tmp/sdd-package-test/bin/pip install --no-deps dist/*.whl
+      - run: |
+          cd /tmp
+          mkdir sdd-target
+          /tmp/sdd-package-test/bin/sdd init sdd-target
+          /tmp/sdd-package-test/bin/sdd check sdd-target
+          /tmp/sdd-package-test/bin/sdd new sample --target sdd-target
+          /tmp/sdd-package-test/bin/sdd validate sdd-target
+      - uses: actions/upload-artifact@v4
+        with:
+          name: wheel
+          path: dist/*.whl
