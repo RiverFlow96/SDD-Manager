@@ -42,7 +42,7 @@ It reports the installed kit version and missing or differing files. It never wr
 
 ## Update an installation
 
-Initialization does not overwrite files. To update an installation, compare the target files with the new kit version, apply changes through review, and preserve local decisions. Do not copy over modified documents blindly. The `.sdd-workflow-kit-version` marker records the version initially installed; the initializer does not change it on subsequent runs.
+Run `python -m sddkit update /path/to/project --dry-run` before updating. Conflicting managed files are preserved; legacy installations without baseline hashes require manual reconciliation. Local policy and agent instructions are preserved. Do not run concurrent installers; rollback is best effort, not crash recovery.
 
 ## Agent-specific variations
 
